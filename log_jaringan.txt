@@ -1,0 +1,8 @@
+===== LOG JARINGAN =====
+Host Name : google.com
+IP Address: 216.239.38.120
+========================
+===== LOG JARINGAN =====
+Host Name : www.polinema.ac.id
+IP Address: 103.182.234.252
+========================
